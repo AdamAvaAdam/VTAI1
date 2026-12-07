@@ -328,7 +328,7 @@ const LOCAL_KEY='vt-daotao-ketqua';
 function loadLocal(){ try{ return JSON.parse(localStorage.getItem(LOCAL_KEY)||'null'); }catch(e){ return null; } }
 function saveLocal(doc){ try{ localStorage.setItem(LOCAL_KEY, JSON.stringify(doc)); return true; }catch(e){ return false; } }
 /* Đăng nhập: tài khoản chung cho học viên */
-const LOGIN_ID='admin', LOGIN_PASS='daotaonhanvien', LOGIN_KEY='vt-daotao-login';
+const LOGIN_ID='admin', LOGIN_PASS='daotao', LOGIN_KEY='vt-daotao-login';
 function loggedIn(){ try{ return localStorage.getItem(LOGIN_KEY)==='1'; }catch(e){ return sessionLogged; } }
 let sessionLogged=false;
 function showLogin(){ $('#login').hidden=false; setTimeout(()=>{ const i=$('#loginId'); if(i) i.focus(); },50); }
